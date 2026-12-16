@@ -1,0 +1,6 @@
+{
+  "name": "Maren Ostrow — Novelist's Bookshelf",
+  "description": "Single-screen dark-edition bookshelf hero for fictional crime novelist Maren Ostrow (1952–1988).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
